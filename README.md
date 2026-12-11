@@ -4,6 +4,8 @@
 
 ## Русский
 
+Сборка сделана под последний хотфикс и патч на момент 12 декабря 2026 года (36 хотфикс, 8 патч)
+
 Модлист моей сборки модов для Baldur's Gate 3, которую я собирал под себя. Фокус на ванильность, вырезанный контент и контент из раннего доступа, разные улучшения, фиксы и Шэдоухарт.
 
 Весь список должен быть совместим, но я не очень разбираюсь во всём этом и работал вместе с Claude, поэтому возможны повторы функций и неработающие моды, хотя я старался этого избежать.
@@ -32,6 +34,8 @@
 Пишите в Issues.
 
 ## English
+
+This build is based on the latest hotfix and patch as of December 12, 2026 (hotfix 36, patch 8).
 
 The modlist of my Baldur's Gate 3 mod build, which I put together for myself. The focus is on staying close to vanilla, cut/Early Access content, various improvements, fixes, and Shadowheart.
 
