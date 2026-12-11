@@ -19,6 +19,7 @@
 - Некоторых модов нет в файле приоритета, потому что они находятся в Overrides.
 - Моды вроде Better Hotbar 2 нужно подбирать под себя: у меня настроено под 21:9, у вас может быть другое.
 - Некоторые моды-переводы самостоятельные: в них уже включён сам мод, поэтому основной ставить не нужно и отдельной записи для него в списке нет (например, Moonlight Armor for Selunite Shadowheart Rus). У обычных модов нужны оба: и основной мод, и перевод.
+- Я не разработчик и не эксперт по сборкам, помогу чем смогу.
 
 ### Файлы
 
@@ -50,6 +51,7 @@ The whole list should be compatible, but I don't understand all of this very wel
 - Some mods are not in the load order file because they are in Overrides.
 - Mods like Better Hotbar 2 need to be set up to suit your own screen: mine are configured for 21:9, yours may differ.
 - Some translation mods are standalone: they already include the mod itself, so you don't need the original mod and it has no separate entry in the list (for example, Moonlight Armor for Selunite Shadowheart Rus). For other mods, both the original mod and its translation are needed.
+- I'm not an expert, I'll help as much as I can.
 
 ### Files
 
